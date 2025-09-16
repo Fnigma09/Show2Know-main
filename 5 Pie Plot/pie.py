@@ -7,7 +7,10 @@ explode = [0.01, 0.2, 0.01]  # 设定各项距离圆心n个半径(就是爆炸�
 # plt.pie(values[-1,3:6],explode=explode,labels=label,autopct='%1.1f%%')#绘制饼图
 
 values = [4, 7, 9]
-plt.pie(values, explode=explode, labels=label, autopct='%1.1f%%')  # 绘制饼图
+# %	固定开头，表示“格式占位符”
+# 1.1f	总宽度至少为 1 位，小数点后保留 1 位，浮点数
+# %%	在字符串里想输出一个真正的“%”字符，就得写两个 %
+plt.pie(values, explode=explode, labels=label, autopct='%1.1f%%')  # 绘制饼图  把数值格式化成 “xx.x%” 的样子，例如23.578… → 23.6%
 plt.title('2018年饼图')
 plt.savefig('./2018年饼图')
 plt.show()

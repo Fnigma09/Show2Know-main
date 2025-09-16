@@ -44,13 +44,13 @@ colors = sns.color_palette("Set2")
 
 # SSIM Box Plot
 df[['disco_ssim', 'champ_ssim', 'magicpose_ssim', 'animateanyone_ssim', 'magicanimate_ssim']].plot.box(
-    title="Box Plot of SSIM Metrics",
-    patch_artist=True,
-    boxprops=dict(facecolor=colors[0], color=colors[0]),
-    medianprops=dict(color='black'),
-    whiskerprops=dict(color=colors[0]),
-    capprops=dict(color=colors[0]),
-    flierprops=dict(markerfacecolor=colors[0], markeredgecolor=colors[0])
+    title="Box Plot of SSIM Metrics",  # 图表标题
+    patch_artist=True,                 # 是否填充箱体颜色
+    boxprops=dict(facecolor=colors[0], color=colors[0]),  # 箱体的填充色和边框色
+    medianprops=dict(color='black'),   # 中位数线的颜色
+    whiskerprops=dict(color=colors[0]),# 须（上下边缘线）的颜色
+    capprops=dict(color=colors[0]),    # 须帽（上下横线）的颜色
+    flierprops=dict(markerfacecolor=colors[0], markeredgecolor=colors[0]) # 异常值的颜色
 )
 plt.grid(linestyle="--", alpha=0.3)
 plt.savefig("output/ssim.png")
